@@ -1,11 +1,11 @@
-# 🕹️ Retro Game AI — Google AI Studio Vibe Coding Codelab
+# Retro Game AI — Google AI Studio Vibe Coding Codelab
 
 مرحباً بك في مستودع ورشة **Retro Game AI**!  
 في هذا الـ Codelab العملي، ستبني لعبة أركيد كلاسيكية قابلة للعب بالكامل من الصفر داخل **Google AI Studio** بأسلوب **Vibe Coding**—حيث تكتب ما تريده باللغة الطبيعية (`Prompts`) فتظهر اللعبة وتعمل مباشرة في المعاينة الحية (**Live Preview**) **دون الحاجة لحفظ ملفات `.html` أو استخدام محرر أكواد**.
 
 ---
 
-## 🎯 ماذا ستتعلم في هذه الورشة؟
+## ماذا ستتعلم في هذه الورشة؟
 - كيف تحوّل فكرة لعبة ريترو إلى نسخة قابلة للعب فوراً داخل **Google AI Studio**.
 - كيف تطوّر الهوية البصرية الكلاسيكية (`8-bit Pixel Art`، شاشة بداية/نهاية، نظام نقاط) على نفس اللعبة.
 - كيف تضيف مؤثرات صوتية كلاسيكية (`Web Audio API`) بدون ملفات خارجية.
@@ -14,7 +14,7 @@
 
 ---
 
-## 📁 هيكل المستودع (Repository Structure)
+## هيكل المستودع (Repository Structure)
 ```text
 retro-game-ai-codelab/
 ├── README.md      # دليل الـ Codelab الكامل (أنت هنا)
@@ -23,7 +23,7 @@ retro-game-ai-codelab/
 
 ---
 
-## ✅ المتطلبات قبل البدء (Prerequisites)
+##  المتطلبات قبل البدء (Prerequisites)
 - لابتوب مع متصفح حديث (`Chrome`, `Edge`, أو `Firefox`).
 - حساب مجاني على [Google AI Studio](https://aistudio.google.com).
 - خيال وفضول لتجربة الأفكار وتطوير لعبتك!
@@ -32,7 +32,7 @@ retro-game-ai-codelab/
 
 ---
 
-## 🚀 خطوات الـ Codelab
+##  خطوات الـ Codelab
 
 ### الخطوة 1: بناء النواة الأساسية للعبة (Core Game Loop)
 افتح **Google AI Studio**، انسخ **Prompt 1** من ملف [`prompts.md`](./prompts.md) وأرسله.
@@ -57,7 +57,7 @@ retro-game-ai-codelab/
 
 ---
 
-## 🏆 تحديات إضافية للمبدعين (Bonus Challenges)
+##  تحديات إضافية للمبدعين (Bonus Challenges)
 1. **Boss Fight:** زعيم عملاق في نهاية كل 3 موجات بشريط طاقة وهجمات متنوعة.
 2. **Theme Swap:** حوّل ثيم اللعبة بالكامل بـ prompt واحد (قراصنة، صحراء عربية، سايبر بانك).
 3. **2-Player Co-op:** أضف مركبة ثانية بأزرار `A / D / W`.
